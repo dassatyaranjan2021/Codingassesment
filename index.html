@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <title>Bundle Builder</title>
+</head>
+
+<body>
+    <div class="container">
+        <!-- Header Section -->
+        <header class="header">
+            <h1 class="main-title">Build Your Perfect Bundle</h1>
+            <p class="subtitle">Select 3 or more products and save 30% on your bundle!</p>
+        </header>
+
+        <!-- Main Content -->
+        <div class="main-content">
+            <!-- Products Grid -->
+            <section class="products-section">
+                <h2 class="section-title">Choose Your Products</h2>
+                <div class="products-grid">
+                    <!-- Product Card 1 -->
+                    <div class="product-card" data-product-id="1">
+                        <div class="product-image">
+                            <img src="https://avstore.in/cdn/shop/files/1.AVStore-Bose-QuietComfort-Wireless-Headphones-Front-Left-Angled-View-Black.jpg?v=1709896228" alt="Wireless Headphones" loading="lazy">
+                            <div class="product-badge">Premium</div>
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-title">Wireless Headphones</h3>
+                            <p class="product-description">High-quality wireless headphones with noise cancellation</p>
+                            <div class="product-price">
+                                <span class="current-price">$149.99</span>
+                                <span class="original-price">$199.99</span>
+                            </div>
+                            <button class="add-to-bundle-btn" data-product-id="1">
+                                <span class="btn-text">Add to Bundle</span>
+                                <span class="btn-icon">+</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Product Card 2 -->
+                    <div class="product-card" data-product-id="2">
+                        <div class="product-image">
+                            <img src="https://m.media-amazon.com/images/I/61Iw0g8zYYL._UF1000,1000_QL80_.jpg" alt="Smart Watch" loading="lazy">
+                            <div class="product-badge">Bestseller</div>
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-title">Smart Watch</h3>
+                            <p class="product-description">Advanced fitness tracking with heart rate monitor</p>
+                            <div class="product-price">
+                                <span class="current-price">$299.99</span>
+                                <span class="original-price">$399.99</span>
+                            </div>
+                            <button class="add-to-bundle-btn" data-product-id="2">
+                                <span class="btn-text">Add to Bundle</span>
+                                <span class="btn-icon">+</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Product Card 3 -->
+                    <div class="product-card" data-product-id="3">
+                        <div class="product-image">
+                            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSi3EiTIaxY1PUx71x9oukWUbNYfPj7HSAkQ&s" alt="Bluetooth Speaker" loading="lazy">
+                            <div class="product-badge">New</div>
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-title">Bluetooth Speaker</h3>
+                            <p class="product-description">Portable speaker with 360° surround sound</p>
+                            <div class="product-price">
+                                <span class="current-price">$79.99</span>
+                                <span class="original-price">$99.99</span>
+                            </div>
+                            <button class="add-to-bundle-btn" data-product-id="3">
+                                <span class="btn-text">Add to Bundle</span>
+                                <span class="btn-icon">+</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Product Card 4 -->
+                    <div class="product-card" data-product-id="4">
+                        <div class="product-image">
+                            <img src="https://www.portronics.com/cdn/shop/files/FLUX_wireless_phone_charger_stand.jpg?v=1734939820" alt="Wireless Charger" loading="lazy">
+                            <div class="product-badge">Eco-Friendly</div>
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-title">Wireless Charger</h3>
+                            <p class="product-description">Fast wireless charging pad for all devices</p>
+                            <div class="product-price">
+                                <span class="current-price">$39.99</span>
+                                <span class="original-price">$59.99</span>
+                            </div>
+                            <button class="add-to-bundle-btn" data-product-id="4">
+                                <span class="btn-text">Add to Bundle</span>
+                                <span class="btn-icon">+</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Product Card 5 -->
+                    <div class="product-card" data-product-id="5">
+                        <div class="product-image">
+                            <img src="https://m.media-amazon.com/images/I/71xlXzGX9aL.jpg" alt="Laptop Stand" loading="lazy">
+                            <div class="product-badge">Ergonomic</div>
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-title">Laptop Stand</h3>
+                            <p class="product-description">Adjustable aluminum laptop stand for better ergonomics</p>
+                            <div class="product-price">
+                                <span class="current-price">$59.99</span>
+                                <span class="original-price">$79.99</span>
+                            </div>
+                            <button class="add-to-bundle-btn" data-product-id="5">
+                                <span class="btn-text">Add to Bundle</span>
+                                <span class="btn-icon">+</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Product Card 6 -->
+                    <div class="product-card" data-product-id="6">
+                        <div class="product-image">
+                            <img src="https://m.media-amazon.com/images/I/61I562PEAaL.jpg" alt="USB-C Hub" loading="lazy">
+                            <div class="product-badge">Essential</div>
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-title">USB-C Hub</h3>
+                            <p class="product-description">Multi-port USB-C hub with HDMI and card reader</p>
+                            <div class="product-price">
+                                <span class="current-price">$49.99</span>
+                                <span class="original-price">$69.99</span>
+                            </div>
+                            <button class="add-to-bundle-btn" data-product-id="6">
+                                <span class="btn-text">Add to Bundle</span>
+                                <span class="btn-icon">+</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Bundle Sidebar -->
+            <aside class="bundle-sidebar">
+                <div class="sidebar-header">
+                    <h3 class="sidebar-title">Your Bundle</h3>
+                    <div class="bundle-progress">
+                        <div class="progress-text">
+                            <span id="selected-count">0</span> of 3 items selected
+                        </div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" id="progress-fill"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="selected-products" id="selected-products">
+                    <div class="empty-state">
+                        <div class="empty-icon">🛍️</div>
+                        <p>Select products to build your bundle</p>
+                    </div>
+                </div>
+
+                <div class="bundle-summary">
+                    <div class="discount-info" id="discount-info" style="display: none;">
+                        <div class="discount-badge">
+                            <span class="discount-text">30% OFF</span>
+                            <span class="discount-subtext">Bundle Discount Applied!</span>
+                        </div>
+                    </div>
+
+                    <div class="price-breakdown">
+                        <div class="price-row">
+                            <span>Subtotal:</span>
+                            <span id="subtotal">$0.00</span>
+                        </div>
+                        <div class="price-row discount-row" id="discount-row" style="display: none;">
+                            <span>Bundle Discount (30%):</span>
+                            <span id="discount-amount">-$0.00</span>
+                        </div>
+                        <div class="price-row total-row">
+                            <span>Total:</span>
+                            <span id="total-price">$0.00</span>
+                        </div>
+                    </div>
+
+                    <button class="add-bundle-btn" id="add-bundle-btn" disabled>
+                        <span class="btn-text">Add Bundle to Cart</span>
+                        <span class="btn-icon">🛒</span>
+                    </button>
+
+                    <div class="bundle-savings" id="bundle-savings" style="display: none;">
+                        <p>You save <span id="savings-amount">$0.00</span> with this bundle!</p>
+                    </div>
+                </div>
+            </aside>
+        </div>
+    </div>
+
+    <!-- Success Modal -->
+    <div class="modal-overlay" id="modal-overlay" style="display: none;">
+        <div class="modal">
+            <div class="modal-header">
+                <h3>Bundle Added to Cart!</h3>
+                <button class="modal-close" id="modal-close">×</button>
+            </div>
+            <div class="modal-content">
+                <div class="success-icon">✅</div>
+                <p>Your bundle has been successfully added to cart.</p>
+                <div class="modal-summary" id="modal-summary"></div>
+            </div>
+            <div class="modal-actions">
+                <button class="btn-secondary" id="continue-shopping">Continue Shopping</button>
+                <button class="btn-primary" id="view-cart">View Cart</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="./script.js"></script>
+</body>
+
+</html>
